@@ -11,6 +11,10 @@
 * https://www.whatismyip.com/email-header-analyzer/
 * http://mxtoolbox.com/EmailHeaders.aspx
 
+# Security headers check
+* https://securityheaders.io/
+* Security header explanations - https://diogomonica.com/2015/12/29/from-double-f-to-double-a/
+
 # Free Website scanners for malware, malicious redirects etc
 * https://sitecheck.sucuri.net/
 * http://quttera.com/

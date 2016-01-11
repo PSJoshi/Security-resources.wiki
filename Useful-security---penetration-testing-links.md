@@ -11,3 +11,8 @@
 * https://www.whatismyip.com/email-header-analyzer/
 * http://mxtoolbox.com/EmailHeaders.aspx
 
+# Free Website scanners for malware, malicious redirects etc
+* https://sitecheck.sucuri.net/
+* http://quttera.com/
+* https://aw-snap.info/file-viewer/
+

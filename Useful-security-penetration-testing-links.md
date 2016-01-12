@@ -24,3 +24,6 @@
 * Various cheat sheets related to Windows file auditing, registry auditing - http://www.malwarearchaeology.com/cheat-sheets
 * Security Audit Events for Windows 7 and Windows Server 2008 R2 - http://www.microsoft.com/en-us/download/details.aspx?id=21561
 * Windows 8 and Windows Server 2012 Security Events - http://www.microsoft.com/en-us/download/details.aspx?id=35753
+
+# Cyber attack visualization 
+* Real time cyber attack visualization across globe by Norse - http://map.ipviking.com/

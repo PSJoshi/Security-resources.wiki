@@ -27,3 +27,9 @@
 
 # Cyber attack visualization 
 * Real time cyber attack visualization across globe by Norse - http://map.ipviking.com/
+
+# Javascript obfuscation
+* http://www.kahusecurity.com/tools/JSDeobfuscator_v0.3.7z
+
+# PHP script obfuscation
+* http://www.kahusecurity.com/tools/PHPConverter_v0.3.7z

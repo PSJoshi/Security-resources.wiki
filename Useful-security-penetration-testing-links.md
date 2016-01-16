@@ -33,3 +33,6 @@
 
 # PHP script obfuscation
 * http://www.kahusecurity.com/tools/PHPConverter_v0.3.7z
+
+# Are you pwned
+* Have you been pwned - https://haveibeenpwned.com

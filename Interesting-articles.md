@@ -3,3 +3,4 @@
 * Detecting file changes on Windows - https://isc.sans.edu/forums/diary/Detecting+file+changes+on+Microsoft+systems+with+FCIV/20091/
 * Scalable File-Centric Malware Analysis and Intrusion Detection System from Lockheed Martin - https://github.com/lmco/laikaboss
 * List of free ISO 27001 and ISO 22301 resources - http://advisera.com/27001academy/blog/2014/09/29/list-of-free-iso-27001-and-iso-22301-resources/
+* Real-Time Search With MongoDB and Solr - http://geniuscarrier.com/real-time-search-with-mongodb-and-solr/

@@ -1,1 +1,0 @@
-* Linux foundation security checklist - https://github.com/lfit/itpol/blob/master/linux-workstation-security.md

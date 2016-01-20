@@ -4,3 +4,4 @@
 * Scalable File-Centric Malware Analysis and Intrusion Detection System from Lockheed Martin - https://github.com/lmco/laikaboss
 * List of free ISO 27001 and ISO 22301 resources - http://advisera.com/27001academy/blog/2014/09/29/list-of-free-iso-27001-and-iso-22301-resources/
 * Real-Time Search With MongoDB and Solr - http://geniuscarrier.com/real-time-search-with-mongodb-and-solr/
+* Generate file hashes recursively - https://raymii.org/s/blog/Generate_hashes_of_files_with_rhash_for_archival_storage.html

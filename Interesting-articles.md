@@ -5,3 +5,4 @@
 * List of free ISO 27001 and ISO 22301 resources - http://advisera.com/27001academy/blog/2014/09/29/list-of-free-iso-27001-and-iso-22301-resources/
 * Real-Time Search With MongoDB and Solr - http://geniuscarrier.com/real-time-search-with-mongodb-and-solr/
 * Generate file hashes recursively - https://raymii.org/s/blog/Generate_hashes_of_files_with_rhash_for_archival_storage.html
+* tshark based http request-response - http://stackoverflow.com/questions/8903815/how-do-i-use-tshark-to-print-request-response-pairs-from-a-pcap-file

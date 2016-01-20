@@ -1,0 +1,1 @@
+* Kinto is a lightweight JSON storage service with synchronisation and sharing abilities - https://github.com/Kinto/kinto

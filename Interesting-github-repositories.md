@@ -3,3 +3,4 @@
 * Search through piles of log data looking for suspect behavior - https://github.com/blackhillsinfosec/RITA
 * Python-based remote access tool/backdoor - https://github.com/sweetsoftware/Ares
 * Netflix sleepy-puppy - XSS Payload Management Framework - https://github.com/Netflix/sleepy-puppy
+* Database Security Scanner - https://github.com/foospidy/DbDat

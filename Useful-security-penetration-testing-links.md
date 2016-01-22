@@ -36,3 +36,6 @@
 
 # Are you pwned
 * Have you been pwned - https://haveibeenpwned.com
+
+# Test For Unsafe Subresources
+* https://sritest.io

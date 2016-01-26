@@ -6,3 +6,5 @@
 * Real-Time Search With MongoDB and Solr - http://geniuscarrier.com/real-time-search-with-mongodb-and-solr/
 * Generate file hashes recursively - https://raymii.org/s/blog/Generate_hashes_of_files_with_rhash_for_archival_storage.html
 * tshark based http request-response - http://stackoverflow.com/questions/8903815/how-do-i-use-tshark-to-print-request-response-pairs-from-a-pcap-file
+* Time series analysis using ipython - http://bicorner.com/2015/11/16/time-series-analysis-using-ipython/
+* Broken link checker - http://rayli.net/blog/wp-content/uploads/2015/03/linkchecker.html

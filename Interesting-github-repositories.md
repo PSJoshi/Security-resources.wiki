@@ -4,3 +4,5 @@
 * Python-based remote access tool/backdoor - https://github.com/sweetsoftware/Ares
 * Netflix sleepy-puppy - XSS Payload Management Framework - https://github.com/Netflix/sleepy-puppy
 * Database Security Scanner - https://github.com/foospidy/DbDat
+* Useful scripts from Xavier Mertens - https://github.com/xme/toolbox
+* security headers parsing - https://github.com/satish28/security_automation/blob/master/checkheaders.py

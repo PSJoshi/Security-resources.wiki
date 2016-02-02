@@ -8,3 +8,4 @@
 * tshark based http request-response - http://stackoverflow.com/questions/8903815/how-do-i-use-tshark-to-print-request-response-pairs-from-a-pcap-file
 * Time series analysis using ipython - http://bicorner.com/2015/11/16/time-series-analysis-using-ipython/
 * Broken link checker - http://rayli.net/blog/wp-content/uploads/2015/03/linkchecker.html
+* Protect against DNS tunneling - http://www.infoworld.com/article/3027195/security/protect-yourself-against-dns-tunneling.html

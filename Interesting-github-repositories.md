@@ -6,3 +6,4 @@
 * Database Security Scanner - https://github.com/foospidy/DbDat
 * Useful scripts from Xavier Mertens - https://github.com/xme/toolbox
 * security headers parsing - https://github.com/satish28/security_automation/blob/master/checkheaders.py
+* pcap http request-response parser - https://github.com/caoqianli/pcap-parser

@@ -1,0 +1,10 @@
+* http://www.modsecurity.org/
+* http://www.aqtronix.com/?PageID=99
+* https://www.owasp.org/index.php/The_ESAPI_Web_Application_Firewall_%28ESAPI_WAF%29
+* http://www.webcastellum.org/
+* http://www.binarysec.com/cms/index.html
+* http://www.jumperz.net/index.php
+* http://openwaf.org/
+* https://www.ironbee.com/
+* http://www.zionsecurity.com/solutions/implementation/web-application-firewall.aspx
+* http://www.smoothwall.net/live/index.php

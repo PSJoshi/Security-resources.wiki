@@ -19,6 +19,8 @@
 * https://sitecheck.sucuri.net/
 * http://quttera.com/
 * https://aw-snap.info/file-viewer/
+* http://wepawet.iseclab.org/index.php
+* https://threatcrowd.org
 
 # Logging cheat sheets
 * Various cheat sheets related to Windows file auditing, registry auditing - http://www.malwarearchaeology.com/cheat-sheets

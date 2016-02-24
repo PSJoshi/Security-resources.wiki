@@ -26,7 +26,7 @@ nmap -A 10.0.0.*
 You can use 2 and even 3 v’s but after 2 the output becomes less useful
 nmap -v 10.0.0.* 
 
-** Traceroute scan
+## Traceroute scan
 Traceroute is useful to map how many hops your packets are taking to reach the destination host.
-#nmap --traceroute 10.0.0.* 
+nmap --traceroute 10.0.0.* 
 

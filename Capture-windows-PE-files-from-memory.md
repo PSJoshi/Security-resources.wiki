@@ -14,5 +14,5 @@ Download Volatility from here - https://github.com/volatilityfoundation/volatili
 ### Sysmon utility from sysinternals 
 This is another useful utility from sysinternals but it doesn't have the possibility to make a copy of the executable or DLL. The events are logged to the Windows event log.
 
-### Interesting link based on OSSEC
+### Interesting link based on OSSEC HIDS
 Tracking malware using OSSEC - https://blog.rootshell.be/2014/02/10/tracking-processesmalwares-using-ossec/

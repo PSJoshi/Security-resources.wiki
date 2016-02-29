@@ -9,3 +9,6 @@
 * Time series analysis using ipython - http://bicorner.com/2015/11/16/time-series-analysis-using-ipython/
 * Broken link checker - http://rayli.net/blog/wp-content/uploads/2015/03/linkchecker.html
 * Protect against DNS tunneling - http://www.infoworld.com/article/3027195/security/protect-yourself-against-dns-tunneling.html
+* FireHOL is a language (and a program to run it) which builds secure, stateful firewalls from easy to understand, human-readable configurations - http://firehol.org/
+* top 10 cyber security tools - https://n0where.net/best-cybersecurity-tools/
+* Building image search engine using python - http://www.pyimagesearch.com/2014/12/01/complete-guide-building-image-search-engine-python-opencv/

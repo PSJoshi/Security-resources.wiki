@@ -22,6 +22,8 @@
 * http://wepawet.iseclab.org/index.php
 * https://threatcrowd.org
 
+# SSL test - testssl.sh is a free command line tool which checks a server's service on any port for the support of TLS/SSL ciphers, protocols as well as recent cryptographic flaws etc - https://github.com/drwetter/testssl.sh
+
 # Logging cheat sheets
 * Various cheat sheets related to Windows file auditing, registry auditing - http://www.malwarearchaeology.com/cheat-sheets
 * Security Audit Events for Windows 7 and Windows Server 2008 R2 - http://www.microsoft.com/en-us/download/details.aspx?id=21561

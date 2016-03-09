@@ -12,3 +12,10 @@
 * Python and Powershell internal penetration testing framework- https://github.com/praetorian-inc/pentestly
 * Python library for searching within audio - https://github.com/worldveil/dejavu
 * Tool for collecting intelligence from public sites/feeds - https://github.com/HurricaneLabs/machinae
+* Open source machine learning DDOS detection tool - https://github.com/equalitie/learn2ban
+* Automatic attack detector and botnet classifier - https://github.com/equalitie/BotHound
+* Bot simulator to test learn2ban and bothound - https://github.com/equalitie/eqbot
+* Simple pubsub-based IP banning engine - https://github.com/equalitie/swabber
+* Feature computed from IP behavior and network traffic to analyze and classify attack/attackers - https://github.com/equalitie/eqfeaturemine
+* Botbanger - Detector of malicious requesters identified via pre-learned SVM Learn2ban model - https://github.com/equalitie/botbanger
+* Bohatei enables flexible and elastic DDoS defense using SDN and NFV - https://github.com/ddos-defense/bohatei

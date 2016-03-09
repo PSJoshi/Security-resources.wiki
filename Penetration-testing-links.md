@@ -22,7 +22,9 @@
 * http://wepawet.iseclab.org/index.php
 * https://threatcrowd.org
 
-# SSL test - testssl.sh is a free command line tool which checks a server's service on any port for the support of TLS/SSL ciphers, protocols as well as recent cryptographic flaws etc - https://github.com/drwetter/testssl.sh
+# SSL tests
+* Qualys SSL Labs - https://www.ssllabs.com/
+* testssl.sh - https://github.com/drwetter/testssl.sh
 
 # Logging cheat sheets
 * Various cheat sheets related to Windows file auditing, registry auditing - http://www.malwarearchaeology.com/cheat-sheets

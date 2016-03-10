@@ -11,3 +11,7 @@
 
 * Microsoft security tools - https://technet.microsoft.com/en-us/security/cc297183
 * http://www.thefreelibrary.com/The+National+Security+Agency's+host+mitigation+package+initiative.-a0415959687
+
+## Securing Nginx 
+* https://calomel.org/nginx.html
+* http://www.cyberciti.biz/tips/linux-unix-bsd-nginx-webserver-security.html

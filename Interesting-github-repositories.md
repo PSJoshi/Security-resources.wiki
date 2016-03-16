@@ -19,3 +19,5 @@
 * Feature computed from IP behavior and network traffic to analyze and classify attack/attackers - https://github.com/equalitie/eqfeaturemine
 * Botbanger - Detector of malicious requesters identified via pre-learned SVM Learn2ban model - https://github.com/equalitie/botbanger
 * Bohatei enables flexible and elastic DDoS defense using SDN and NFV - https://github.com/ddos-defense/bohatei
+* OSSEC tools - https://github.com/ncsa/ossec-tools
+* Blackhole router site - https://github.com/ncsa/bhr-site

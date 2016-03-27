@@ -13,8 +13,8 @@
 ## Alexia Rank and its history for a domain:
 * python bindings for Amazon Alexia service(http://aws.amazon.com/awis/) - https://github.com/muhuk/python-awis
 * Find historical Alexia rank
-** http://www.rank2traffic.com/
-** http://siterankdata.com/
-** http://alexarankhistory.com/
-** http://www.alexarankchart.com/
+  * http://www.rank2traffic.com/
+  * http://siterankdata.com/
+  * http://alexarankhistory.com/
+  * http://www.alexarankchart.com/
 

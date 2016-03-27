@@ -9,3 +9,12 @@
 
 ## Aggregated IP/url reputation services list by Lenny Zeltser
 * https://zeltser.com/lookup-malicious-websites/
+
+## Alexia Rank and its history for a domain:
+* python bindings for Amazon Alexia service(http://aws.amazon.com/awis/) - https://github.com/muhuk/python-awis
+* Find historical Alexia rank
+** http://www.rank2traffic.com/
+** http://siterankdata.com/
+** http://alexarankhistory.com/
+** http://www.alexarankchart.com/
+

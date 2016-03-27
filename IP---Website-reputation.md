@@ -11,6 +11,7 @@
 * https://zeltser.com/lookup-malicious-websites/
 
 ## Alexia Rank and its history for a domain:
+* http://www.alexa.com/siteinfo/domain_name e.g. domain_name can be www.google.co.in
 * python bindings for Amazon Alexia service(http://aws.amazon.com/awis/) - https://github.com/muhuk/python-awis
 * Find historical Alexia rank
   * http://www.rank2traffic.com/

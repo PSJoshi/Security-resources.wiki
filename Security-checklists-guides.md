@@ -15,6 +15,7 @@
 ## Securing Nginx 
 * https://calomel.org/nginx.html
 * http://www.cyberciti.biz/tips/linux-unix-bsd-nginx-webserver-security.html
+
 ## Security guides of various linux distributions
 * Fedora security guide - https://docs.fedoraproject.org/en-US/Fedora/19/html/Security_Guide/index.html
 * Ubuntu security guide - https://www.gov.uk/government/publications/end-user-devices-security-guidance-ubuntu-1404-lts

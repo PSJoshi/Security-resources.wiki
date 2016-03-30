@@ -11,4 +11,8 @@ https://github.com/danielguerra69/bro-debian-elasticsearch
 * scan-udp - https://github.com/sethhall/bro-junk-drawer/blob/master/scan_udp.bro
 * Seth's bro scripts - https://github.com/sethhall/bro-junk-drawer/
 
+## Interesting Apps
+* Bro top - https://github.com/criticalstack/brotop/
+* logstash plugin for bro logs - https://github.com/BrashEndeavours/logstash-input-bro
+
 Bro - supports csv as well as JSON formats for logs. You can use JSON to send logs to elastic using bro-elastic plugin. In addition, elasticsearch also have written a plugin - "de_dot" to avoid "dot" issue in field names.

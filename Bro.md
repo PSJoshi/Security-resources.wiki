@@ -14,5 +14,6 @@ https://github.com/danielguerra69/bro-debian-elasticsearch
 ## Interesting Apps
 * Bro top - https://github.com/criticalstack/brotop/
 * logstash plugin for bro logs - https://github.com/BrashEndeavours/logstash-input-bro
-
+* Generate logstash configuration from Bro log headers - http://brostash.herokuapp.com/
+ 
 Bro - supports csv as well as JSON formats for logs. You can use JSON to send logs to elastic using bro-elastic plugin. In addition, elasticsearch also have written a plugin - "de_dot" to avoid "dot" issue in field names.

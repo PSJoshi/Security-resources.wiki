@@ -22,3 +22,5 @@ Bro - supports csv as well as JSON formats for logs. You can use JSON to send lo
 * Bro scripts to filter out large and fast flows - 
   * https://github.com/sethhall/bro-bulkflows
   * https://github.com/JustinAzoff/bro-react
+## Bro Presentations
+* Bro troubleshooting - https://speakerdeck.com/vladg/bro-deployment-verification-and-troubleshooting

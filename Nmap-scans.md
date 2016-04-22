@@ -30,3 +30,5 @@ nmap -v 10.0.0.*
 Traceroute is useful to map how many hops your packets are taking to reach the destination host.
 nmap --traceroute 10.0.0.* 
 
+## Slow comprehensive scan
+nmap -sS -sU -T4 -A -v -PE -PP -PS80,443 -PA3389 -PU40125 -PY -g 53 –script "default or (discovery and safe)" 10.10.10.77

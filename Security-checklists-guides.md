@@ -20,3 +20,10 @@
 * Fedora security guide - https://docs.fedoraproject.org/en-US/Fedora/19/html/Security_Guide/index.html
 * Ubuntu security guide - https://www.gov.uk/government/publications/end-user-devices-security-guidance-ubuntu-1404-lts
 * Debian security guide - https://www.debian.org/doc/manuals/securing-debian-howto/index.en.html
+
+## Google Vendor Security Assessment Questionnaire
+* Web Application Security Questionnaire - https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/webapp.json
+* Infrastructure Security https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/infrastructure.json
+* Physical and Data center Security - https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/physical_and_datacenter.json
+* Security and privacy program - https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/security_privacy_programs.json
+ 

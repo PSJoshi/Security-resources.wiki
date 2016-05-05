@@ -21,3 +21,4 @@
 * Bohatei enables flexible and elastic DDoS defense using SDN and NFV - https://github.com/ddos-defense/bohatei
 * OSSEC tools - https://github.com/ncsa/ossec-tools
 * Blackhole router site - https://github.com/ncsa/bhr-site
+* Detect changed files using PHP/MySQL/CRON- https://github.com/dklynn/SuperScan

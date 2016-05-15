@@ -22,3 +22,6 @@
 * OSSEC tools - https://github.com/ncsa/ossec-tools
 * Blackhole router site - https://github.com/ncsa/bhr-site
 * Detect changed files using PHP/MySQL/CRON- https://github.com/dklynn/SuperScan
+* Nmap parser and search CVEs
+  * https://github.com/NorthernSec/CVE-Scan
+  * https://github.com/savon-noir/python-libnmap/blob/master/examples/es_plugin.py

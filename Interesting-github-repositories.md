@@ -25,3 +25,5 @@
 * Nmap parser and search CVEs
   * https://github.com/NorthernSec/CVE-Scan
   * https://github.com/savon-noir/python-libnmap/blob/master/examples/es_plugin.py
+* Data analysis with python - https://github.com/RichardAfolabi/Data_Analysis_with_Python/tree/master/virus_malware_analytics
+* Interesting projects from click security - https://clicksecurity.github.io/data_hacking/

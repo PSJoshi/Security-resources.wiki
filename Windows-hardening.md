@@ -1,0 +1,1 @@
+* Penetration Testers’ Guide to Windows 10 Privacy & Security - https://medium.com/@securitystreak/the-2017-pentester-guide-to-windows-10-privacy-security-cf734c510b8d#.dk2k39sg7

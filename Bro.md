@@ -22,5 +22,15 @@ Bro - supports csv as well as JSON formats for logs. You can use JSON to send lo
 * Bro scripts to filter out large and fast flows - 
   * https://github.com/sethhall/bro-bulkflows
   * https://github.com/JustinAzoff/bro-react
+  * https://gist.github.com/grigorescu
 ## Bro Presentations
 * Bro troubleshooting - https://speakerdeck.com/vladg/bro-deployment-verification-and-troubleshooting
+Bro Snippets  - https://github.com/anthonykasza/scratch_pad
+scripts to help beginners program in Bro - https://github.com/anthonykasza/beginner_brogramming
+## Bro Threat intelligence
+* http://blog.opensecurityresearch.com/2014/03/identifying-malware-traffic-with-bro.html
+* https://www.crowdstrike.com/blog/maximizing-network-threat-intel-bro/
+
+* PCAP files - https://github.com/aboutsecurity/Bro-samples/
+* Sad state of security intelligence - https://www.hurricanelabs.com/blog/bad-formatting-options-the-sad-state-of-security-intel
+* MAC-IP associations - https://gist.github.com/grigorescu/a28b814a8fb626e2a7b4715d278198aa

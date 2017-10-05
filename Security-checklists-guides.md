@@ -26,4 +26,8 @@
 * Infrastructure Security https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/infrastructure.json
 * Physical and Data center Security - https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/physical_and_datacenter.json
 * Security and privacy program - https://vsaq-demo.withgoogle.com/vsaq.html?qpath=questionnaires/security_privacy_programs.json
+
+## Web security guides
+* Mozilla web security guidelines - https://wiki.mozilla.org/Security/Guidelines/Web_Security
+* Google web security fundamentals - https://developers.google.com/web/fundamentals/security/?hl=en
  

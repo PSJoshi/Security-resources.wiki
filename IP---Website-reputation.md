@@ -20,3 +20,5 @@
   * http://www.alexarankchart.com/
 ## Search Indicators of compromise(IOC)
 * https://www.threatminer.org/
+## HSTS preloaded lits
+* domain check - https://hstspreload.org/?domain=nic.in
